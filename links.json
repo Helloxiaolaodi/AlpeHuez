@@ -1542,6 +1542,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "电子税务局吉林",
+                    "url": "https://jilin.chinatax.gov.cn/",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3240,5 +3257,5 @@
             ]
         }
     ],
-    "md5": "ac89d1f3e23fc762922f7dbcdd8a3969"
+    "md5": "d2b547286d5f170e964e1c36f26f5ba9"
 }
