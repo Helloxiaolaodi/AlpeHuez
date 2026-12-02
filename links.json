@@ -2226,6 +2226,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "国立国语院韩国语-汉语学习词典",
+                    "url": "https://krdict.korean.go.kr/chn/mainAction",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3308,5 +3325,5 @@
             ]
         }
     ],
-    "md5": "0c1ecc9a7c039371b9b51e251b879886"
+    "md5": "2dc93b7e2ba104a9550007c4e42edd7b"
 }
