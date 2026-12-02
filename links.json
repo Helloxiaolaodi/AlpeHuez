@@ -2629,6 +2629,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "Cyclingnews Forum",
+                    "url": "https://forum.cyclingnews.com/",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3376,5 +3393,5 @@
             ]
         }
     ],
-    "md5": "0b95b87a10d721c3fd99f7aad531c076"
+    "md5": "4dde46775073431005584686a8072076"
 }
