@@ -2663,6 +2663,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "中央气象台",
+                    "url": "http://www.nmc.cn/publish/forecast",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3410,5 +3427,5 @@
             ]
         }
     ],
-    "md5": "57297bc041e848dfd4195840e86a377e"
+    "md5": "df073063adde8a162d8123b800fb5346"
 }
