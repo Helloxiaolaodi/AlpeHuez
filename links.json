@@ -2646,6 +2646,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "msn_날씨",
+                    "url": "https://www.msn.com/ko-kr/weather/forecast/in-%EC%A4%91%EA%B5%AD,%EC%9E%A5%EC%8B%9C?loc=eyJsIjoi64Kc7LC97ZiEIiwiciI6IuyepeyLnCIsImMiOiLspJHqta0iLCJpIjoiQ04iLCJnIjoia28ta3IiLCJ4IjoiMTE1Ljg2Mjc2MjQ1MTE3MTg4IiwieSI6IjI4LjY3ODU2NTk3OTAwMzkwNiJ9&weadegreetype=C",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3393,5 +3410,5 @@
             ]
         }
     ],
-    "md5": "4dde46775073431005584686a8072076"
+    "md5": "57297bc041e848dfd4195840e86a377e"
 }
