@@ -2680,6 +2680,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "intervals.icu",
+                    "url": "https://www.intervals.icu/",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3427,5 +3444,5 @@
             ]
         }
     ],
-    "md5": "df073063adde8a162d8123b800fb5346"
+    "md5": "d4c4add91509f53784ad73a8b9ec76c7"
 }
