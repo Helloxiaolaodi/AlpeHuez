@@ -884,6 +884,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "silva",
+                    "url": "https://www.arb-silva.de/",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3478,5 +3495,5 @@
             ]
         }
     ],
-    "md5": "d94bbf13bca17100604c96a134950860"
+    "md5": "9b8b587e6ef2332a6882ecf2dc5b6e0a"
 }
