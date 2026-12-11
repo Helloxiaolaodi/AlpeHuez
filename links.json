@@ -2714,6 +2714,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "江西省自然资源厅",
+                    "url": "https://bnr.jiangxi.gov.cn/",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3461,5 +3478,5 @@
             ]
         }
     ],
-    "md5": "283fb107fd1eb0fd88d6d10d77576a5f"
+    "md5": "d94bbf13bca17100604c96a134950860"
 }
