@@ -1576,6 +1576,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "zotero_xulab",
+                    "url": "https://jc.xulab.science/",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3529,5 +3546,5 @@
             ]
         }
     ],
-    "md5": "1792e9181d9650bc7f60748f6be959e5"
+    "md5": "a6dcb3586ffa78a37c28a7a59e49558c"
 }
