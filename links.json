@@ -2487,6 +2487,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "科技云会（腾讯版）会议预约",
+                    "url": "https://yunhui.cstcloud.cn/",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3546,5 +3563,5 @@
             ]
         }
     ],
-    "md5": "a6dcb3586ffa78a37c28a7a59e49558c"
+    "md5": "5ce7d63bf10fbc642d858a6e5281c5a4"
 }
