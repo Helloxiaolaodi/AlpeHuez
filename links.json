@@ -2504,6 +2504,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "科技云通行证官网",
+                    "url": "passport.escience.cn",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3563,5 +3580,5 @@
             ]
         }
     ],
-    "md5": "5ce7d63bf10fbc642d858a6e5281c5a4"
+    "md5": "012e108b10927d70dcdfb683294162af"
 }
