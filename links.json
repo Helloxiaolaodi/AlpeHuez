@@ -2833,6 +2833,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "UCI-CX",
+                    "url": "https://www.ucicyclocrossworldcup.com/en",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3580,5 +3597,5 @@
             ]
         }
     ],
-    "md5": "012e108b10927d70dcdfb683294162af"
+    "md5": "3d1f168b1b15e762ab46ca50c4ed8b74"
 }
