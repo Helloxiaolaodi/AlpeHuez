@@ -2850,6 +2850,23 @@
                     "tags": [],
                     "isVpnRequired": false,
                     "clickCount": 0
+                },
+                {
+                    "icon": {
+                        "text": "",
+                        "itemType": 2,
+                        "src": "",
+                        "backgroundColor": ""
+                    },
+                    "sort": 99999,
+                    "title": "月光宝盒",
+                    "url": "https://www.huaqidigital.com/",
+                    "openMethod": 1,
+                    "lanUrl": "",
+                    "description": "",
+                    "tags": [],
+                    "isVpnRequired": false,
+                    "clickCount": 0
                 }
             ]
         },
@@ -3597,5 +3614,5 @@
             ]
         }
     ],
-    "md5": "3d1f168b1b15e762ab46ca50c4ed8b74"
+    "md5": "b167cb05cbdfd538ae8acb7f0a6a5e4f"
 }
